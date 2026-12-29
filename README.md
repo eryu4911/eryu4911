@@ -12,7 +12,7 @@
 
 ## 开源贡献
 
-- [first-contributions](https://github.com/firstcontributions/first-contributions) 贡献者（2026-12-29）：PR [#130890](https://github.com/firstcontributions/first-contributions/pull/130890) 已合并，名字写进了 [Contributors.md](https://github.com/firstcontributions/first-contributions/blob/main/Contributors.md)（搜 `eryu4911`）
+- [first-contributions](https://github.com/firstcontributions/first-contributions) 贡献者（2026-12-29）：PR [#130890](https://github.com/firstcontributions/first-contributions/pull/130890) 已合并，名字写进了 [Contributors.md](https://github.com/firstcontributions/first-contributions/blob/main/Contributors.md)（`eryu4911`）
 
 ## 项目
 
